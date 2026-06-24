@@ -1,0 +1,4 @@
+# Core client needs `mcp` (drives the Node sidecar over MCP stdio); >=1.5 for StdioServerParameters cwd=.
+mcp>=1.5
+# LlamaIndex retriever (constrained to the minor this demo was verified against):
+llama-index-core>=0.14,<0.15   # for saihm_memory.SaihmRetriever (llama_index.core.retrievers.BaseRetriever)
